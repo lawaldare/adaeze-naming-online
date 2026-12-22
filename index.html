@@ -1,0 +1,2396 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="You are invited to our daughter's naming ceremony on Tuesday, 29 December 2026 at 4:00pm, joining online via Google Meet. With love from The Lawals." />
+    <meta name="theme-color" content="#f3e8fd" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Our Daughter's Naming Ceremony" />
+    <meta
+      property="og:description"
+      content="Tuesday, 29 December 2026 at 4:00pm, joining online via Google Meet. With love from The Lawals." />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%237e57c2' d='M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z'/%3E%3C/svg%3E" />
+    <title>Adaeze Naming Ceremony</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&display=swap"
+      rel="stylesheet" />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        font-family: 'Cormorant Garamond', Georgia, serif;
+        background: #ffffff;
+        color: #2d2238;
+        padding-bottom: max(
+          env(safe-area-inset-bottom, 0px),
+          var(--bottom-padding, 0px)
+        );
+        -webkit-font-smoothing: antialiased;
+        overflow-x: clip;
+      }
+      body.locked {
+        overflow: hidden;
+      }
+      ::selection {
+        background: #e9defc;
+        color: #34244d;
+      }
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid #7e57c2;
+        outline-offset: 3px;
+        border-radius: 6px;
+      }
+      button {
+        font-family: inherit;
+        cursor: pointer;
+        background: none;
+        border: none;
+        min-height: 2.25rem;
+        -webkit-tap-highlight-color: transparent;
+      }
+      img {
+        display: block;
+        max-width: 100%;
+      }
+      .font-script {
+        font-family: 'Great Vibes', 'Cormorant Garamond', cursive;
+        font-weight: 400;
+      }
+      .font-readable {
+        font-family:
+          ui-sans-system,
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          'Helvetica Neue',
+          Arial,
+          sans-serif;
+      }
+      .eyebrow {
+        letter-spacing: 0.32em;
+        text-transform: uppercase;
+        font-weight: 600;
+      }
+      .gold-frame {
+        border: 1px solid #b794e6;
+        outline: 1px solid rgba(183, 148, 230, 0.45);
+        outline-offset: 6px;
+      }
+      .divider {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+      }
+      .divider .line {
+        height: 1px;
+        width: 64px;
+        background: #b794e6;
+        opacity: 0.7;
+      }
+      .divider svg {
+        width: 16px;
+        height: 16px;
+        color: #b794e6;
+      }
+      .section-heading {
+        text-align: center;
+      }
+      .section-heading .eyebrow {
+        font-size: 11px;
+        color: #7e57c2;
+      }
+      .section-heading h2 {
+        font-size: 48px;
+        line-height: 1.15;
+        margin-top: 4px;
+      }
+      .section-heading .divider {
+        margin-top: 12px;
+      }
+
+      /* ---------- Sealed cover ---------- */
+      #cover {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        overflow: hidden;
+      }
+      .cover-panel {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 50%;
+        overflow: hidden;
+        container-type: size;
+        background:
+          radial-gradient(
+            ellipse 340px 200px at 18% 22%,
+            rgba(255, 255, 255, 0.55),
+            transparent 65%
+          ),
+          radial-gradient(
+            ellipse 300px 190px at 82% 68%,
+            rgba(246, 201, 216, 0.45),
+            transparent 65%
+          ),
+          radial-gradient(
+            ellipse 220px 150px at 65% 12%,
+            rgba(167, 127, 224, 0.18),
+            transparent 70%
+          ),
+          radial-gradient(
+            ellipse 260px 170px at 28% 84%,
+            rgba(167, 127, 224, 0.14),
+            transparent 70%
+          ),
+          linear-gradient(160deg, #f3e8fd 0%, #e6d7fb 45%, #f9e2ee 100%);
+        transition: transform 1400ms cubic-bezier(0.7, 0, 0.2, 1);
+      }
+      .cover-panel.left {
+        left: 0;
+      }
+      .cover-panel.right {
+        right: 0;
+      }
+      #cover.opening .cover-panel.left {
+        transform: translateX(-102%);
+      }
+      #cover.opening .cover-panel.right {
+        transform: translateX(102%);
+      }
+      .cover-photo {
+        position: absolute;
+        top: 1.5vh;
+        top: 1.5cqh;
+        height: 103vh;
+        height: 103cqh;
+        width: 77.25vh;
+        width: 77.25cqh;
+        max-width: none;
+        object-fit: cover;
+        pointer-events: none;
+        -webkit-mask-image: linear-gradient(
+          90deg,
+          transparent,
+          black 10%,
+          black 90%,
+          transparent
+        );
+        mask-image: linear-gradient(
+          90deg,
+          transparent,
+          black 10%,
+          black 90%,
+          transparent
+        );
+      }
+      .cover-panel.left .cover-photo {
+        left: calc(100% - 38.625vh);
+        left: calc(100% - 38.625cqh);
+      }
+      .cover-panel.right .cover-photo {
+        left: -38.625vh;
+        left: -38.625cqh;
+      }
+      .cover-photo-veil {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: linear-gradient(
+          180deg,
+          rgba(253, 238, 244, 0.72) 0%,
+          rgba(253, 238, 244, 0.3) 26%,
+          rgba(246, 232, 247, 0.3) 52%,
+          rgba(233, 222, 252, 0.45) 78%,
+          rgba(253, 238, 244, 0.8) 100%
+        );
+      }
+      .gold-ribbon {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 3px;
+        transform: translateX(-50%);
+        background: linear-gradient(
+          90deg,
+          #a678e8 0%,
+          #c9adf3 28%,
+          #e9defc 50%,
+          #c9adf3 72%,
+          #a678e8 100%
+        );
+        box-shadow: 0 0 24px rgba(183, 148, 230, 0.5);
+        transition: opacity 0.5s;
+      }
+      #cover.opening .gold-ribbon,
+      #cover.opening .cover-content {
+        opacity: 0;
+      }
+      .cover-content {
+        position: absolute;
+        inset: 0;
+        z-index: 10;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 56px 24px;
+        text-align: center;
+        transition: opacity 0.5s;
+        overflow-y: auto;
+        text-shadow:
+          0 1px 16px rgba(255, 248, 252, 0.95),
+          0 0 36px rgba(255, 248, 252, 0.75);
+      }
+      .cover-top {
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+      .cover-top .eyebrow.invited {
+        font-size: 11px;
+        color: #75599c;
+      }
+      .cover-title {
+        font-size: 48px;
+        line-height: 1.15;
+        color: #34244d;
+        margin-top: 12px;
+      }
+      .cover-top .eyebrow.ceremony {
+        font-size: 11px;
+        color: #7e57c2;
+        margin-top: 12px;
+      }
+      .seal-wrap {
+        margin-top: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .wax-seal {
+        width: 128px;
+        height: 128px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(
+          circle at 34% 30%,
+          #e9defc 0%,
+          #cdb2f5 34%,
+          #b794e6 58%,
+          #9773d9 82%,
+          #7e57c2 100%
+        );
+        box-shadow:
+          0 10px 34px rgba(126, 87, 194, 0.35),
+          0 0 42px rgba(183, 148, 230, 0.55),
+          inset 0 2px 6px rgba(255, 255, 255, 0.8),
+          inset 0 -6px 14px rgba(90, 60, 150, 0.45);
+        border-radius: 48% 52% 50% 50%/52% 48% 52% 48%;
+        transition:
+          transform 0.35s,
+          box-shadow 0.35s;
+        animation: seal-pulse 2.6s ease-in-out infinite;
+      }
+      .wax-seal:hover,
+      .wax-seal:focus-visible {
+        box-shadow:
+          0 14px 40px rgba(126, 87, 194, 0.4),
+          0 0 64px rgba(183, 148, 230, 0.8),
+          inset 0 2px 6px rgba(255, 255, 255, 0.85),
+          inset 0 -6px 14px rgba(90, 60, 150, 0.45);
+      }
+      .wax-seal-inner {
+        width: 72%;
+        height: 72%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        border: 1.5px solid rgba(255, 255, 255, 0.65);
+        border-radius: 50%;
+        box-shadow:
+          inset 0 1px 4px rgba(90, 60, 150, 0.45),
+          0 1px 2px rgba(255, 255, 255, 0.6);
+      }
+      .wax-seal-inner svg {
+        width: 36px;
+        height: 36px;
+      }
+      .wax-seal-inner .open-word {
+        font-size: 24px;
+        line-height: 1;
+        margin-top: 2px;
+      }
+      @keyframes seal-pulse {
+        0%,
+        100% {
+          filter: brightness(1);
+        }
+        50% {
+          filter: brightness(1.12);
+        }
+      }
+      .tap-note {
+        margin-top: 24px;
+        border-radius: 999px;
+        background: rgba(255, 248, 252, 0.7);
+        padding: 6px 16px;
+        font-size: 11px;
+        color: #6d439e;
+        -webkit-backdrop-filter: blur(4px);
+        backdrop-filter: blur(4px);
+      }
+      .cover-bottom {
+        margin-top: 32px;
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      .cover-bottom p {
+        font-size: 20px;
+        font-weight: 500;
+        font-style: italic;
+        color: #5f4a73;
+      }
+      @media (min-width: 640px) {
+        .cover-title {
+          font-size: 60px;
+        }
+        .wax-seal {
+          width: 144px;
+          height: 144px;
+        }
+      }
+
+      /* ---------- Music button ---------- */
+      #musicBtn {
+        position: fixed;
+        right: 16px;
+        top: max(16px, calc(env(safe-area-inset-top, 0px) + 16px));
+        z-index: 80;
+        display: none;
+        align-items: center;
+        gap: 8px;
+        min-height: 48px;
+        border-radius: 999px;
+        border: 2px solid #9773d9;
+        background: #ffffff;
+        padding: 12px 20px 12px 16px;
+        font-size: 16px;
+        font-weight: 700;
+        color: #6a45b8;
+        box-shadow: 0 10px 28px rgba(126, 87, 194, 0.45);
+        font-family:
+          ui-sans-system,
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          Arial,
+          sans-serif;
+      }
+      #musicBtn.shown {
+        display: flex;
+      }
+      #musicBtn svg {
+        width: 20px;
+        height: 20px;
+        flex-shrink: 0;
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        position: relative;
+        height: 100vh;
+        height: 100svh;
+        max-height: 980px;
+        min-height: 620px;
+        overflow: hidden;
+        background: #fdf3f7;
+        container-type: size;
+      }
+      .hero-img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: 50% 18%;
+      }
+      @media (min-width: 640px) {
+        .hero-img {
+          object-fit: contain;
+        }
+      }
+      .hero-veil {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: linear-gradient(
+          to bottom,
+          rgba(253, 238, 244, 0.4),
+          transparent 50%,
+          rgba(233, 222, 252, 0.45)
+        );
+      }
+      .petal {
+        position: absolute;
+        top: 0;
+        border-radius: 80% 0 80% 0;
+        background: linear-gradient(135deg, #f9d7e2, #d9c2f7);
+        opacity: 0;
+        animation: petal-fall linear infinite;
+        pointer-events: none;
+        display: none;
+      }
+      body.opened .petal {
+        display: block;
+      }
+      @keyframes petal-fall {
+        0% {
+          transform: translate3d(0, -6vh, 0) rotate(0);
+          opacity: 0;
+        }
+        8% {
+          opacity: 0.85;
+        }
+        50% {
+          transform: translate3d(3.5vw, 46vh, 0) rotate(190deg);
+        }
+        92% {
+          opacity: 0.7;
+        }
+        100% {
+          transform: translate3d(-2vw, 104vh, 0) rotate(360deg);
+          opacity: 0;
+        }
+      }
+      .hero-text {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 13%;
+        padding: 0 24px;
+        text-align: center;
+        text-shadow:
+          0 1px 14px rgba(255, 251, 253, 0.95),
+          0 0 34px rgba(255, 251, 253, 0.8);
+      }
+      @media (min-width: 640px) {
+        .hero-text {
+          top: 11%;
+        }
+      }
+      .hero-text .eyebrow {
+        font-size: 11px;
+        color: #8a5fc9;
+      }
+      .hero-text h1 {
+        font-size: 60px;
+        line-height: 1.05;
+        color: #2d2238;
+        margin-top: 8px;
+      }
+      .hero-text h1 span {
+        display: block;
+      }
+      @media (min-width: 640px) {
+        .hero-text h1 {
+          font-size: 72px;
+        }
+      }
+      .hero-daughter {
+        margin-top: 12px;
+        font-size: 20px;
+        font-weight: 500;
+        font-style: italic;
+        color: #7a6a8f;
+      }
+      @keyframes rise-in {
+        from {
+          opacity: 0;
+          transform: translateY(26px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      body.opened .rise-in {
+        animation: rise-in 1s cubic-bezier(0.22, 0.8, 0.3, 1) both;
+      }
+      body.opened .rise-in-1 {
+        animation-delay: 0.15s;
+      }
+      body.opened .rise-in-3 {
+        animation-delay: 0.55s;
+      }
+      body.opened .rise-in-4 {
+        animation-delay: 0.8s;
+      }
+      .scan-stack {
+        position: absolute;
+        left: calc(50vw - 18.2vh);
+        left: calc(50cqw - 18.2cqh);
+        top: 51.4vh;
+        top: 51.4cqh;
+        width: 22.6vh;
+        width: 22.6cqh;
+        height: 29.8vh;
+        height: 29.8cqh;
+      }
+      .scan-stack-inner {
+        position: relative;
+        height: 100%;
+        width: 100%;
+        transform: rotate(-5deg);
+      }
+      .scan-print {
+        position: absolute;
+        width: 70%;
+        border-radius: 3px;
+        border: 1px solid #e9defc;
+        background: #fff;
+        padding: 0.7vh 0.7vh 1.9vh;
+        padding: 0.7cqh 0.7cqh 1.9cqh;
+        box-shadow: 0 1.2vh 3vh rgba(126, 87, 194, 0.3);
+        box-shadow: 0 1.2cqh 3cqh rgba(126, 87, 194, 0.3);
+      }
+      .scan-print img {
+        aspect-ratio: 4/3;
+        width: 100%;
+        border-radius: 2px;
+        object-fit: cover;
+      }
+      .scan-1 {
+        left: 0;
+        top: 0;
+        transform: rotate(-3deg);
+        z-index: 1;
+      }
+      .scan-2 {
+        right: 0;
+        top: 27.5%;
+        transform: rotate(2deg);
+        z-index: 2;
+      }
+      .scan-3 {
+        left: 13%;
+        top: 55%;
+        transform: rotate(-1deg);
+        z-index: 3;
+      }
+      .scroll-cue {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 20px;
+        display: flex;
+        justify-content: center;
+      }
+      .scroll-cue a {
+        width: 44px;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 999px;
+        border: 1px solid #b794e6;
+        background: rgba(255, 255, 255, 0.85);
+        color: #8a5fc9;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+        -webkit-backdrop-filter: blur(4px);
+        backdrop-filter: blur(4px);
+      }
+      .scroll-cue svg {
+        width: 20px;
+        height: 20px;
+      }
+
+      /* ---------- Invitation card ---------- */
+      .invitation {
+        position: relative;
+        z-index: 10;
+        margin: -40px auto 0;
+        max-width: 672px;
+        padding: 0 8px;
+      }
+      @media (min-width: 640px) {
+        .invitation {
+          padding: 0 20px;
+        }
+      }
+      .invitation-card {
+        border-radius: 28px;
+        background: #fff;
+        padding: 40px 24px;
+        text-align: center;
+        box-shadow: 0 24px 60px rgba(126, 87, 194, 0.16);
+      }
+      @media (min-width: 640px) {
+        .invitation-card {
+          padding: 40px 48px;
+        }
+      }
+      .invitation-card .eyebrow {
+        font-size: 11px;
+        color: #7e57c2;
+      }
+      .invitation-name {
+        font-size: 48px;
+        line-height: 1.15;
+        margin-top: 12px;
+      }
+      .invitation-card .divider {
+        margin: 20px 0;
+      }
+      .welcome {
+        max-width: 448px;
+        margin: 0 auto;
+        font-size: 1.35rem;
+        line-height: 1.625;
+      }
+      .details {
+        max-width: 448px;
+        margin: 32px auto 0;
+        display: grid;
+        gap: 20px;
+        text-align: center;
+      }
+      @media (min-width: 640px) {
+        .details {
+          grid-template-columns: 1fr 1fr;
+        }
+        .details .venue-cell {
+          grid-column: span 2;
+        }
+      }
+      .details .eyebrow {
+        font-size: 10px;
+        color: #6f6a7a;
+      }
+      .details .value {
+        margin-top: 4px;
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 1.375;
+      }
+
+      /* ---------- Schedule ---------- */
+      .schedule {
+        margin-top: 56px;
+        background: #fdeef4;
+        padding: 40px 20px;
+      }
+      .schedule ol {
+        position: relative;
+        max-width: 448px;
+        margin: 28px auto 0;
+        list-style: none;
+      }
+      .schedule li {
+        position: relative;
+        display: flex;
+        gap: 16px;
+        padding-bottom: 14px;
+      }
+      .schedule li:last-child {
+        padding-bottom: 0;
+      }
+      .schedule li:not(:last-child)::after {
+        content: '';
+        position: absolute;
+        left: 19px;
+        top: 40px;
+        height: calc(100% - 40px);
+        width: 1px;
+        background: #b794e6;
+        opacity: 0.5;
+      }
+      .schedule .num {
+        width: 40px;
+        height: 40px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 999px;
+        border: 1px solid #b794e6;
+        background: #fdeef4;
+        font-size: 24px;
+        line-height: 1;
+        color: #7e57c2;
+      }
+      .schedule .item {
+        padding-top: 2px;
+      }
+      .schedule h3 {
+        font-size: 1.3rem;
+        font-weight: 600;
+        line-height: 1.25;
+      }
+      .schedule .handler {
+        font-size: 1.05rem;
+        font-weight: 600;
+        line-height: 1.375;
+        color: #7e57c2;
+      }
+      .schedule .detail {
+        font-size: 16px;
+        font-style: italic;
+        line-height: 1.375;
+        color: #6f6a7a;
+      }
+
+      /* ---------- Hymn ---------- */
+      .hymn {
+        background: #e9defc;
+        padding: 64px 20px;
+      }
+      .hymn-card {
+        max-width: 576px;
+        margin: 36px auto 0;
+        border-radius: 28px;
+        background: #fff;
+        padding: 40px 20px;
+        text-align: center;
+        box-shadow: 0 24px 60px rgba(126, 87, 194, 0.14);
+      }
+      @media (min-width: 640px) {
+        .hymn-card {
+          padding: 40px;
+        }
+      }
+      .hymn-card h3 {
+        font-size: 48px;
+        line-height: 1.15;
+        color: #34244d;
+      }
+      .hymn-author {
+        margin-top: 12px;
+        font-size: 18px;
+        font-style: italic;
+        color: #6f6a7a;
+      }
+      .hymn-card .divider {
+        margin: 24px 0;
+      }
+      .hymn-parts {
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+      }
+      .hymn-part.chorus {
+        border-radius: 16px;
+        background: #fdeef4;
+        padding: 24px 16px;
+      }
+      .hymn-part .eyebrow {
+        font-size: 11px;
+        color: #7e57c2;
+      }
+      .hymn-lines {
+        margin-top: 12px;
+        font-size: 1.1rem;
+        font-weight: 500;
+        line-height: 1.75;
+        color: #34244d;
+      }
+      .hymn-lines span {
+        display: block;
+      }
+      @media (min-width: 640px) {
+        .hymn-lines {
+          font-size: 20px;
+          line-height: 1.8;
+        }
+      }
+
+      /* ---------- Her names ---------- */
+      .names {
+        max-width: 672px;
+        margin: 0 auto;
+        padding: 80px 20px 0;
+      }
+      .names-card {
+        max-width: 448px;
+        margin: 36px auto 0;
+        border-radius: 28px;
+        background: #fff;
+        padding: 40px 24px;
+        text-align: center;
+        box-shadow: 0 24px 60px rgba(126, 87, 194, 0.14);
+      }
+      @media (min-width: 640px) {
+        .names-card {
+          padding: 40px;
+        }
+      }
+      .names ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .baby-name {
+        font-weight: 700;
+        line-height: 1.15;
+        letter-spacing: 0.01em;
+        color: #34244d;
+        font-size: clamp(1.75rem, 9vw, 2.9rem);
+      }
+      .name-meaning {
+        max-width: 384px;
+        margin: 8px auto 0;
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.375;
+        color: #4a4358;
+      }
+      @media (min-width: 640px) {
+        .name-meaning {
+          font-size: 20px;
+        }
+      }
+      .name-giver {
+        margin-top: 8px;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 1.375;
+        color: #7e57c2;
+      }
+      @media (min-width: 640px) {
+        .name-giver {
+          font-size: 18px;
+        }
+      }
+      .names .divider {
+        margin-top: 20px;
+      }
+
+      /* ---------- Venue ---------- */
+      .venue {
+        max-width: 672px;
+        margin: 0 auto;
+        padding: 80px 8px 0;
+      }
+      @media (min-width: 640px) {
+        .venue {
+          padding: 80px 20px 0;
+        }
+      }
+      .pill-btn {
+        display: inline-block;
+        margin-top: 24px;
+        border-radius: 999px;
+        padding: 10px 28px;
+        font-size: 18px;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .online-card {
+        max-width: 448px;
+        margin: 36px auto 0;
+        border-radius: 28px;
+        border: 1px solid #f0e2f2;
+        background: #fdeef4;
+        padding: 36px 24px;
+        text-align: center;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+      }
+      .online-card > svg {
+        width: 36px;
+        height: 36px;
+        margin: 0 auto;
+        color: #7e57c2;
+      }
+      .online-card h3 {
+        font-size: 36px;
+        line-height: 1.15;
+        margin-top: 12px;
+      }
+      .online-card p {
+        max-width: 384px;
+        margin: 12px auto 0;
+        font-size: 1.25rem;
+        line-height: 1.625;
+        color: #6f6a7a;
+      }
+      .meet-btn {
+        background: #c9adf3;
+        color: #34244d;
+        box-shadow: 0 4px 14px rgba(126, 87, 194, 0.3);
+      }
+
+      /* ---------- Closing ---------- */
+      .closing {
+        margin-top: 80px;
+        background: #fdeef4;
+        padding: 64px 20px;
+        text-align: center;
+      }
+      .closing .with-love {
+        font-size: 48px;
+        line-height: 1.15;
+        margin-top: 24px;
+      }
+      .closing .parents {
+        font-size: 24px;
+        margin-top: 8px;
+      }
+      .closing .thanks {
+        max-width: 384px;
+        margin: 16px auto 0;
+        font-size: 18px;
+        font-style: italic;
+        line-height: 1.625;
+        color: #6f6a7a;
+      }
+
+      /* ---------- Gallery ---------- */
+      .gallery {
+        background: #e9defc;
+        padding: 64px 20px;
+      }
+      .gallery-inner {
+        max-width: 768px;
+        margin: 0 auto;
+      }
+      .gallery-intro {
+        max-width: 448px;
+        margin: 28px auto 0;
+        text-align: center;
+        font-size: 1.3rem;
+        line-height: 1.625;
+        color: #6f6a7a;
+      }
+      .gallery-tap {
+        margin-top: 12px;
+        text-align: center;
+        font-size: 10px;
+        color: #7e57c2;
+      }
+      .gallery-grid {
+        margin-top: 32px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      @media (min-width: 640px) {
+        .gallery-grid {
+          gap: 20px;
+        }
+      }
+      .gallery figure {
+        position: relative;
+        overflow: hidden;
+        border-radius: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.7);
+        background: #fff;
+        padding: 6px;
+        box-shadow: 0 16px 40px rgba(126, 87, 194, 0.18);
+      }
+      .gallery figure button {
+        display: block;
+        width: 100%;
+        overflow: hidden;
+        border-radius: 15px;
+        padding: 0;
+      }
+      .gallery figure img {
+        aspect-ratio: 3/4;
+        width: 100%;
+        background: #fdeef4;
+        object-fit: contain;
+      }
+
+      /* ---------- Lightbox ---------- */
+      /* Above the music button (z-index 80) so the close button is never covered. */
+      #lightbox {
+        position: fixed;
+        inset: 0;
+        z-index: 90;
+        display: none;
+        flex-direction: column;
+        background: #241733;
+        padding: env(safe-area-inset-top, 0px) 16px
+          max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      #lightbox.shown {
+        display: flex;
+      }
+      .lb-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 0;
+      }
+      .lb-count {
+        font-size: 11px;
+        color: #e9defc;
+      }
+      .lb-close {
+        width: 44px;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        font-size: 24px;
+        color: #fff;
+      }
+      .lb-stage {
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .lb-stage img {
+        max-height: 100%;
+        max-width: 100%;
+        border-radius: 16px;
+        object-fit: contain;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+      }
+      .lb-bottom {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 0;
+      }
+      .lb-nav {
+        width: 48px;
+        height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        color: #fff;
+      }
+      .lb-nav svg {
+        width: 24px;
+        height: 24px;
+      }
+      .lb-caption {
+        font-size: 30px;
+        color: #f6c9d8;
+      }
+
+      /* ---------- Web browsers: desktop, mouse, short windows ---------- */
+      #invitation {
+        scroll-margin-top: 24px;
+      }
+      .meet-actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 24px;
+      }
+      .meet-actions .pill-btn {
+        margin-top: 0;
+      }
+      .copy-btn {
+        border-radius: 999px;
+        border: 2px solid #9773d9;
+        background: #fff;
+        color: #6a45b8;
+        padding: 10px 24px;
+        font-size: 18px;
+        font-weight: 600;
+      }
+      .online-card .meet-url {
+        margin-top: 18px;
+        font-size: 16px;
+        line-height: 1.5;
+      }
+      .meet-url a {
+        color: #6a45b8;
+        font-weight: 600;
+        word-break: break-all;
+      }
+      .copy-status {
+        display: block;
+        min-height: 1.5em;
+        margin-top: 6px;
+        font-size: 15px;
+        color: #6a45b8;
+        font-family:
+          ui-sans-system,
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          Arial,
+          sans-serif;
+      }
+      .lb-stage img {
+        -webkit-user-drag: none;
+        user-select: none;
+      }
+      @media (min-width: 1024px) {
+        .section-heading h2 {
+          font-size: 56px;
+        }
+        .cover-content {
+          padding: 64px 32px;
+        }
+        .cover-title {
+          font-size: 72px;
+        }
+        .hero {
+          max-height: 900px;
+        }
+        .hero-text h1 {
+          font-size: 84px;
+        }
+        .invitation {
+          max-width: 760px;
+        }
+        .schedule ol {
+          max-width: 560px;
+        }
+        .hymn-card {
+          max-width: 680px;
+        }
+        .names {
+          max-width: 760px;
+        }
+        .names-card {
+          max-width: 560px;
+        }
+        .venue {
+          max-width: 760px;
+        }
+        .online-card {
+          max-width: 560px;
+        }
+        .gallery-inner {
+          max-width: 1080px;
+        }
+        .gallery-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+      @media (max-height: 640px) {
+        .cover-content {
+          padding: 24px;
+        }
+        .cover-title {
+          font-size: 40px;
+        }
+        .wax-seal {
+          width: 104px;
+          height: 104px;
+        }
+        .tap-note {
+          margin-top: 14px;
+        }
+        .cover-bottom {
+          margin-top: 18px;
+        }
+        .hero {
+          min-height: 560px;
+        }
+        .hero-text h1 {
+          font-size: 48px;
+        }
+      }
+      @media (hover: hover) and (pointer: fine) {
+        .wax-seal:hover {
+          transform: scale(1.04);
+        }
+        #musicBtn:hover {
+          background: #f3e8fd;
+        }
+        .meet-btn:hover {
+          background: #b794e6;
+        }
+        .copy-btn:hover {
+          background: #f3e8fd;
+        }
+        .scroll-cue a:hover {
+          background: #fff;
+        }
+        .gallery figure img {
+          transition: transform 0.35s ease;
+        }
+        .gallery figure button:hover img {
+          transform: scale(1.03);
+        }
+        .lb-nav:hover,
+        .lb-close:hover {
+          background: rgba(255, 255, 255, 0.14);
+        }
+      }
+      @media print {
+        #cover,
+        #musicBtn,
+        .scroll-cue,
+        .petal,
+        #lightbox,
+        .copy-btn,
+        .copy-status,
+        .hero {
+          display: none !important;
+        }
+        body,
+        body.locked {
+          overflow: visible !important;
+        }
+        .invitation {
+          margin-top: 24px;
+        }
+        .schedule,
+        .hymn,
+        .names,
+        .venue,
+        .closing,
+        .gallery {
+          break-inside: avoid-page;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .petal {
+          display: none !important;
+        }
+        .wax-seal {
+          animation: none;
+          transition: none;
+        }
+        body.opened .rise-in {
+          animation-duration: 0.01s;
+        }
+        html {
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+    <noscript
+      ><style>
+        #cover,
+        #musicBtn,
+        .petal {
+          display: none !important;
+        }
+        body.locked {
+          overflow: visible !important;
+        }
+      </style></noscript
+    >
+  </head>
+  <body class="locked">
+    <!-- Theme song: the family's own chorus MP3, audio only with no visible
+     player, mastered at a gentle background level in the file itself
+     (about 12% amplitude) because iPhones ignore element volume.
+     It preloads behind the sealed cover so the seal tap starts it
+     instantly, then loops. -->
+    <audio
+      id="themeSong"
+      src="assets/emi-ma-bimo-chorus.mp3"
+      loop
+      preload="auto"
+      aria-hidden="true"></audio>
+
+    <!-- ---------- Sealed cover ---------- -->
+    <div id="cover" role="dialog" aria-label="Sealed invitation cover">
+      <div class="cover-panel left">
+        <img
+          class="cover-photo"
+          src="assets/cover-pregnancy.webp"
+          alt=""
+          aria-hidden="true" />
+        <div class="cover-photo-veil" aria-hidden="true"></div>
+      </div>
+      <div class="cover-panel right">
+        <img
+          class="cover-photo"
+          src="assets/cover-pregnancy.webp"
+          alt=""
+          aria-hidden="true" />
+        <div class="cover-photo-veil" aria-hidden="true"></div>
+      </div>
+      <div class="gold-ribbon" aria-hidden="true"></div>
+      <div class="cover-content">
+        <div class="cover-top">
+          <p class="eyebrow invited">You are invited to</p>
+          <p class="font-script cover-title">Our Daughter&rsquo;s</p>
+          <p class="eyebrow ceremony">Naming Ceremony</p>
+        </div>
+        <div class="seal-wrap">
+          <button
+            type="button"
+            id="sealBtn"
+            class="wax-seal"
+            aria-label="Open the invitation">
+            <span class="wax-seal-inner">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.3"
+                aria-hidden="true">
+                <circle cx="12" cy="12" r="2.4" />
+                <path
+                  d="M12 3.5c1.6 1.8 1.6 4.2 0 6-1.6-1.8-1.6-4.2 0-6ZM12 20.5c-1.6-1.8-1.6-4.2 0-6 1.6 1.8 1.6 4.2 0 6ZM3.5 12c1.8-1.6 4.2-1.6 6 0-1.8 1.6-4.2 1.6-6 0ZM20.5 12c-1.8 1.6-4.2 1.6-6 0 1.8-1.6 4.2-1.6 6 0Z" />
+              </svg>
+              <span class="font-script open-word">Open</span>
+            </span>
+          </button>
+          <p class="eyebrow tap-note">Click or tap the seal to open</p>
+        </div>
+        <div class="cover-bottom">
+          <p>With love from The Lawals</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Music toggle, shown from the moment the seal is tapped, pinned
+     top-right above everything so it is always visible and tappable. -->
+    <button
+      type="button"
+      id="musicBtn"
+      aria-label="Play the theme song, Emi ma bimo"
+      aria-pressed="false">
+      <svg
+        id="musicIconPlay"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+        aria-hidden="true">
+        <path
+          d="M9 18.5a3 3 0 1 1-2-2.83V5.2c0-.4.26-.76.64-.9l10-3.33A1 1 0 0 1 19 1.92v12.75a3 3 0 1 1-2-2.83V5.31L9 7.98v10.52Z" />
+      </svg>
+      <svg
+        id="musicIconPause"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+        aria-hidden="true"
+        style="display: none">
+        <rect x="6" y="5" width="4" height="14" rx="1" />
+        <rect x="14" y="5" width="4" height="14" rx="1" />
+      </svg>
+      <span id="musicLabel">Play music</span>
+    </button>
+
+    <main>
+      <!-- ---------- Hero scene ---------- -->
+      <section class="hero" aria-label="Invitation welcome">
+        <img
+          class="hero-img"
+          src="assets/hero-invitation.webp"
+          fetchpriority="high"
+          decoding="async"
+          alt="Watercolour illustration of blush and lavender flowers, balloons and a ribbon-tied invitation envelope" />
+        <div class="hero-veil" aria-hidden="true"></div>
+        <span
+          class="petal"
+          style="
+            left: 6%;
+            width: 13px;
+            height: 13px;
+            animation-duration: 13s;
+            animation-delay: 0s;
+          "
+          aria-hidden="true"></span>
+        <span
+          class="petal"
+          style="
+            left: 16%;
+            width: 10px;
+            height: 10px;
+            animation-duration: 16s;
+            animation-delay: 3s;
+          "
+          aria-hidden="true"></span>
+        <span
+          class="petal"
+          style="
+            left: 27%;
+            width: 15px;
+            height: 15px;
+            animation-duration: 12s;
+            animation-delay: 6s;
+          "
+          aria-hidden="true"></span>
+        <span
+          class="petal"
+          style="
+            left: 39%;
+            width: 9px;
+            height: 9px;
+            animation-duration: 17s;
+            animation-delay: 1.5s;
+          "
+          aria-hidden="true"></span>
+        <span
+          class="petal"
+          style="
+            left: 52%;
+            width: 12px;
+            height: 12px;
+            animation-duration: 14s;
+            animation-delay: 4.5s;
+          "
+          aria-hidden="true"></span>
+        <span
+          class="petal"
+          style="
+            left: 63%;
+            width: 10px;
+            height: 10px;
+            animation-duration: 15s;
+            animation-delay: 7.5s;
+          "
+          aria-hidden="true"></span>
+        <span
+          class="petal"
+          style="
+            left: 74%;
+            width: 14px;
+            height: 14px;
+            animation-duration: 12.5s;
+            animation-delay: 2s;
+          "
+          aria-hidden="true"></span>
+        <span
+          class="petal"
+          style="
+            left: 85%;
+            width: 9px;
+            height: 9px;
+            animation-duration: 16.5s;
+            animation-delay: 5s;
+          "
+          aria-hidden="true"></span>
+        <span
+          class="petal"
+          style="
+            left: 93%;
+            width: 12px;
+            height: 12px;
+            animation-duration: 13.5s;
+            animation-delay: 8.5s;
+          "
+          aria-hidden="true"></span>
+        <div class="hero-text">
+          <p class="eyebrow rise-in">With grateful hearts</p>
+          <h1
+            class="font-script rise-in rise-in-1"
+            tabindex="-1"
+            id="heroHeading">
+            <span>Our Daughter&rsquo;s</span><span>Naming Ceremony</span>
+          </h1>
+          <p class="hero-daughter rise-in rise-in-3">
+            Daughter of Mr and Mrs Lawal
+          </p>
+        </div>
+        <div class="scan-stack rise-in rise-in-4">
+          <div class="scan-stack-inner">
+            <figure class="scan-print scan-1">
+              <img
+                src="assets/scan-2.jpg"
+                loading="lazy"
+                decoding="async"
+                alt="Baby ultrasound scan photo" />
+            </figure>
+            <figure class="scan-print scan-2">
+              <img
+                src="assets/scan-3.webp"
+                loading="lazy"
+                decoding="async"
+                alt="Baby ultrasound scan photo" />
+            </figure>
+            <figure class="scan-print scan-3">
+              <img
+                src="assets/scan-1.png"
+                loading="lazy"
+                decoding="async"
+                alt="Baby ultrasound scan photo" />
+            </figure>
+          </div>
+        </div>
+        <div class="scroll-cue">
+          <a href="#invitation" aria-label="Scroll to the invitation card">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true">
+              <path d="m5 9 7 7 7-7" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- ---------- Invitation card ---------- -->
+      <section id="invitation" class="invitation">
+        <div class="invitation-card gold-frame">
+          <p class="eyebrow">The invitation</p>
+          <p class="font-script invitation-name">Our Daughter</p>
+          <div class="divider" aria-hidden="true">
+            <span class="line"></span>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" />
+            </svg>
+            <span class="line"></span>
+          </div>
+          <p class="welcome">
+            With grateful hearts, we invite you to join us as we name our
+            daughter and celebrate the gift of her life with family and friends.
+          </p>
+          <div class="details">
+            <div>
+              <p class="eyebrow">Date</p>
+              <p class="value">Tuesday, 29 December 2026</p>
+            </div>
+            <div>
+              <p class="eyebrow">Time</p>
+              <p class="value">4:00pm</p>
+            </div>
+            <div class="venue-cell">
+              <p class="eyebrow">Venue</p>
+              <p class="value">Online via Google Meet</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- Order of the day ---------- -->
+      <section class="schedule" aria-label="Ceremony schedule">
+        <div class="section-heading">
+          <p class="eyebrow">Order of the day</p>
+          <h2 class="font-script">The Celebration</h2>
+          <div class="divider" aria-hidden="true">
+            <span class="line"></span>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" />
+            </svg>
+            <span class="line"></span>
+          </div>
+        </div>
+        <ol>
+          <li>
+            <span class="font-script num">1</span>
+            <div class="item">
+              <h3>Opening Prayer</h3>
+              <p class="detail">2 mins</p>
+            </div>
+          </li>
+          <li>
+            <span class="font-script num">2</span>
+            <div class="item">
+              <h3>Praise and Worship</h3>
+              <p class="detail">5 mins</p>
+            </div>
+          </li>
+          <li>
+            <span class="font-script num">3</span>
+            <div class="item">
+              <h3>Welcome Address</h3>
+              <p class="detail">2 mins</p>
+            </div>
+          </li>
+          <li>
+            <span class="font-script num">4</span>
+            <div class="item">
+              <h3>Congregational Hymn</h3>
+              <p class="detail">3 mins</p>
+            </div>
+          </li>
+          <li>
+            <span class="font-script num">5</span>
+            <div class="item">
+              <h3>Short Exhortation / Message</h3>
+              <p class="handler">Pastor Fidelis Okukusie</p>
+              <p class="detail">5 to 10 mins</p>
+            </div>
+          </li>
+          <li>
+            <span class="font-script num">6</span>
+            <div class="item">
+              <h3>Naming and Baby Dedication</h3>
+              <p class="handler">Pastor Fidelis Okukusie</p>
+              <p class="detail">10 mins</p>
+            </div>
+          </li>
+          <li>
+            <span class="font-script num">7</span>
+            <div class="item">
+              <h3>Special Prayer for the Baby</h3>
+              <p class="handler">Pastor Seye Dairo</p>
+              <p class="detail">5 mins</p>
+            </div>
+          </li>
+          <li>
+            <span class="font-script num">8</span>
+            <div class="item">
+              <h3>Prayer for the Parents and Family</h3>
+              <p class="handler">Pastor Seye Dairo</p>
+              <p class="detail">5 mins</p>
+            </div>
+          </li>
+          <li>
+            <span class="font-script num">9</span>
+            <div class="item">
+              <h3>Vote of Thanks</h3>
+              <p class="detail">3 mins</p>
+            </div>
+          </li>
+          <li>
+            <span class="font-script num">10</span>
+            <div class="item">
+              <h3>Closing Prayer and Benediction</h3>
+              <p class="detail">3 mins</p>
+            </div>
+          </li>
+          <li>
+            <span class="font-script num">11</span>
+            <div class="item"><h3>Reception and Photography</h3></div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ---------- Congregational hymn ---------- -->
+      <section class="hymn" aria-label="Congregational hymn">
+        <div class="section-heading">
+          <p class="eyebrow">Please join in singing</p>
+          <h2 class="font-script">Congregational Hymn</h2>
+          <div class="divider" aria-hidden="true">
+            <span class="line"></span>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" />
+            </svg>
+            <span class="line"></span>
+          </div>
+        </div>
+        <div class="hymn-card gold-frame">
+          <h3 class="font-script">Great Is Thy Faithfulness</h3>
+          <p class="hymn-author">Words by Thomas O. Chisholm</p>
+          <div class="divider" aria-hidden="true">
+            <span class="line"></span>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" />
+            </svg>
+            <span class="line"></span>
+          </div>
+          <div class="hymn-parts">
+            <div class="hymn-part">
+              <p class="eyebrow">Verse 1</p>
+              <p class="font-readable hymn-lines">
+                <span>Great is Thy faithfulness, O God my Father,</span>
+                <span>There is no shadow of turning with Thee;</span>
+                <span>Thou changest not, Thy compassions, they fail not;</span>
+                <span>As Thou hast been Thou forever wilt be.</span>
+              </p>
+            </div>
+            <div class="hymn-part chorus">
+              <p class="eyebrow">Chorus</p>
+              <p class="font-readable hymn-lines">
+                <span>Great is Thy faithfulness!</span>
+                <span>Great is Thy faithfulness!</span>
+                <span>Morning by morning new mercies I see;</span>
+                <span>All I have needed Thy hand hath provided;</span>
+                <span>Great is Thy faithfulness, Lord, unto me!</span>
+              </p>
+            </div>
+            <div class="hymn-part">
+              <p class="eyebrow">Verse 2</p>
+              <p class="font-readable hymn-lines">
+                <span>Summer and winter, and springtime and harvest,</span>
+                <span>Sun, moon and stars in their courses above,</span>
+                <span>Join with all nature in manifold witness</span>
+                <span>To Thy great faithfulness, mercy and love.</span>
+              </p>
+            </div>
+            <div class="hymn-part chorus">
+              <p class="eyebrow">Chorus</p>
+              <p class="font-readable hymn-lines">
+                <span>Great is Thy faithfulness!</span>
+                <span>Great is Thy faithfulness!</span>
+                <span>Morning by morning new mercies I see;</span>
+                <span>All I have needed Thy hand hath provided;</span>
+                <span>Great is Thy faithfulness, Lord, unto me!</span>
+              </p>
+            </div>
+            <div class="hymn-part">
+              <p class="eyebrow">Verse 3</p>
+              <p class="font-readable hymn-lines">
+                <span>Pardon for sin and a peace that endureth,</span>
+                <span>Thine own dear presence to cheer and to guide;</span>
+                <span>Strength for today and bright hope for tomorrow,</span>
+                <span>Blessings all mine, with ten thousand beside!</span>
+              </p>
+            </div>
+            <div class="hymn-part chorus">
+              <p class="eyebrow">Chorus</p>
+              <p class="font-readable hymn-lines">
+                <span>Great is Thy faithfulness!</span>
+                <span>Great is Thy faithfulness!</span>
+                <span>Morning by morning new mercies I see;</span>
+                <span>All I have needed Thy hand hath provided;</span>
+                <span>Great is Thy faithfulness, Lord, unto me!</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- Her names ---------- -->
+      <section class="names" aria-label="Her names">
+        <div class="section-heading">
+          <p class="eyebrow">With love and thanksgiving</p>
+          <h2 class="font-script">Her Names</h2>
+          <div class="divider" aria-hidden="true">
+            <span class="line"></span>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" />
+            </svg>
+            <span class="line"></span>
+          </div>
+        </div>
+        <div class="names-card gold-frame">
+          <ul class="font-readable">
+            <li>
+              <p class="baby-name">Oluwashindara</p>
+              <p class="name-meaning">&ldquo;God still does wonders&rdquo;</p>
+              <p class="name-giver">Given by Father</p>
+              <div class="divider" aria-hidden="true">
+                <span class="line"></span
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" /></svg
+                ><span class="line"></span>
+              </div>
+            </li>
+            <li>
+              <p class="baby-name">Munachimso</p>
+              <p class="name-meaning">
+                &ldquo;I am with God, God is with me&rdquo;
+              </p>
+              <p class="name-giver">Given by Mother</p>
+              <div class="divider" aria-hidden="true">
+                <span class="line"></span
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" /></svg
+                ><span class="line"></span>
+              </div>
+            </li>
+            <li>
+              <p class="baby-name">Adaeze</p>
+              <p class="name-meaning">
+                &ldquo;First daughter of the king, a princess&rdquo;
+              </p>
+              <p class="name-giver">Given by Mother</p>
+              <div class="divider" aria-hidden="true">
+                <span class="line"></span
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" /></svg
+                ><span class="line"></span>
+              </div>
+            </li>
+            <li>
+              <p class="baby-name">Mosebolatan</p>
+              <p class="name-meaning">
+                &ldquo;I thought honour and wealth had ended, but they
+                continue&rdquo;
+              </p>
+              <p class="name-giver">Given by Grandma</p>
+              <div class="divider" aria-hidden="true">
+                <span class="line"></span
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" /></svg
+                ><span class="line"></span>
+              </div>
+            </li>
+            <li>
+              <p class="baby-name">Nifemi</p>
+              <p class="name-meaning">&ldquo;Love me, I am loved&rdquo;</p>
+              <p class="name-giver">Given by Aunt Seun Lawal</p>
+              <div class="divider" aria-hidden="true">
+                <span class="line"></span
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" /></svg
+                ><span class="line"></span>
+              </div>
+            </li>
+            <li>
+              <p class="baby-name">Oluwafisayomi</p>
+              <p class="name-meaning">&ldquo;God has added to my joy&rdquo;</p>
+              <p class="name-giver">Given by Uncle Dare Lawal</p>
+              <div class="divider" aria-hidden="true">
+                <span class="line"></span
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" /></svg
+                ><span class="line"></span>
+              </div>
+            </li>
+            <li>
+              <p class="baby-name">Eliana</p>
+              <p class="name-meaning">&ldquo;God has answered&rdquo;</p>
+              <p class="name-giver">Given by Aunt Victoria Ojigbo</p>
+              <div class="divider" aria-hidden="true">
+                <span class="line"></span
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" /></svg
+                ><span class="line"></span>
+              </div>
+            </li>
+            <li>
+              <p class="baby-name">Joanna</p>
+              <p class="name-meaning">&ldquo;God is gracious&rdquo;</p>
+              <p class="name-giver">Given by Aunt Juliet Ojigbo</p>
+              <div class="divider" aria-hidden="true">
+                <span class="line"></span
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" /></svg
+                ><span class="line"></span>
+              </div>
+            </li>
+            <li>
+              <p class="baby-name">Star</p>
+              <p class="name-meaning">&ldquo;A shining star&rdquo;</p>
+              <p class="name-giver">Given by Aunt Franca Ojigbo</p>
+              <div class="divider" aria-hidden="true">
+                <span class="line"></span
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" /></svg
+                ><span class="line"></span>
+              </div>
+            </li>
+            <li>
+              <p class="baby-name">Zikorachi</p>
+              <p class="name-meaning">
+                &ldquo;Show the world what God has done&rdquo;
+              </p>
+              <p class="name-giver">Given by Aunt Meggi Ojigbo</p>
+              <div class="divider" aria-hidden="true">
+                <span class="line"></span
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" /></svg
+                ><span class="line"></span>
+              </div>
+            </li>
+            <li>
+              <p class="baby-name">Ihedinma</p>
+              <p class="name-meaning">&ldquo;That which is good&rdquo;</p>
+              <p class="name-giver">Given by Uncle Emmanuel Ojigbo</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ---------- Venue ---------- -->
+      <section class="venue" aria-label="Venue">
+        <div class="section-heading">
+          <p class="eyebrow">Where</p>
+          <h2 class="font-script">The Venue</h2>
+          <div class="divider" aria-hidden="true">
+            <span class="line"></span>
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" />
+            </svg>
+            <span class="line"></span>
+          </div>
+        </div>
+        <div class="online-card">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            aria-hidden="true">
+            <rect x="3" y="7" width="12" height="10" rx="2.5" />
+            <path d="m15 10.5 6-3.5v10l-6-3.5" />
+          </svg>
+          <h3 class="font-script">Joining online</h3>
+          <p>
+            For those joining from afar, you are warmly welcome to join us live
+            via Google Meet.
+          </p>
+          <div class="meet-actions">
+            <a
+              class="pill-btn meet-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://meet.google.com/ajq-wkku-drf"
+              >Join on Google Meet</a
+            >
+            <button type="button" class="copy-btn" id="copyMeetBtn">
+              Copy Meet link
+            </button>
+          </div>
+          <p class="meet-url">
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://meet.google.com/ajq-wkku-drf"
+              >meet.google.com/ajq-wkku-drf</a
+            >
+          </p>
+          <span
+            class="copy-status"
+            id="copyMeetStatus"
+            role="status"
+            aria-live="polite"></span>
+        </div>
+      </section>
+
+      <!-- ---------- Closing ---------- -->
+      <footer class="closing">
+        <div class="divider" aria-hidden="true">
+          <span class="line"></span>
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" />
+          </svg>
+          <span class="line"></span>
+        </div>
+        <p class="font-script with-love">With Love</p>
+        <p class="parents">The Lawals</p>
+        <p class="thanks">
+          Thank you for sharing in the joy of our daughter and the blessing of
+          her name.
+        </p>
+      </footer>
+
+      <!-- ---------- Gallery ---------- -->
+      <section class="gallery" aria-label="Photo gallery">
+        <div class="gallery-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Sweet moments</p>
+            <h2 class="font-script">Photo Gallery</h2>
+            <div class="divider" aria-hidden="true">
+              <span class="line"></span>
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2c1.2 3.4 3.4 5.6 6.8 6.8-3.4 1.2-5.6 3.4-6.8 6.8-1.2-3.4-3.4-5.6-6.8-6.8C8.6 7.6 10.8 5.4 12 2Z" />
+              </svg>
+              <span class="line"></span>
+            </div>
+          </div>
+          <p class="gallery-intro">
+            A few of our favourite moments, shared with love.
+          </p>
+          <p class="eyebrow gallery-tap">Click or tap a photo to enlarge</p>
+          <div class="gallery-grid" id="galleryGrid">
+            <figure>
+              <button
+                type="button"
+                data-index="0"
+                aria-label="Enlarge photo 1 of 6: Mother seated in a pink MOM cap, holding burgundy baby shoes over her bump">
+                <img
+                  src="assets/gallery-1.jpg"
+                  loading="lazy"
+                  decoding="async"
+                  draggable="false"
+                  alt="Mother seated in a pink MOM cap, holding burgundy baby shoes over her bump" />
+              </button>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                data-index="1"
+                aria-label="Enlarge photo 2 of 6: Mother in a pink MOM cap hugging father in a grey DAD cap beside the Christmas tree, holding burgundy baby shoes">
+                <img
+                  src="assets/gallery-2.jpg"
+                  loading="lazy"
+                  decoding="async"
+                  draggable="false"
+                  alt="Mother in a pink MOM cap hugging father in a grey DAD cap beside the Christmas tree, holding burgundy baby shoes" />
+              </button>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                data-index="2"
+                aria-label="Enlarge photo 3 of 6: Mother and father laughing together beside the Christmas tree, father holding burgundy baby shoes">
+                <img
+                  src="assets/gallery-3.jpg"
+                  loading="lazy"
+                  decoding="async"
+                  draggable="false"
+                  alt="Mother and father laughing together beside the Christmas tree, father holding burgundy baby shoes" />
+              </button>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                data-index="3"
+                aria-label="Enlarge photo 4 of 6: Silhouette of mother standing while father kneels to kiss her bump, in front of the lit Christmas tree">
+                <img
+                  src="assets/gallery-4.jpg"
+                  loading="lazy"
+                  decoding="async"
+                  draggable="false"
+                  alt="Silhouette of mother standing while father kneels to kiss her bump, in front of the lit Christmas tree" />
+              </button>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                data-index="4"
+                aria-label="Enlarge photo 5 of 6: Mother and father laughing together in red traditional outfits with coral beads">
+                <img
+                  src="assets/gallery-5.jpg"
+                  loading="lazy"
+                  decoding="async"
+                  draggable="false"
+                  alt="Mother and father laughing together in red traditional outfits with coral beads" />
+              </button>
+            </figure>
+            <figure>
+              <button
+                type="button"
+                data-index="5"
+                aria-label="Enlarge photo 6 of 6: Father seated in a white traditional top and fila cap, with mother standing behind him in a purple and teal gele and lace outfit">
+                <img
+                  src="assets/gallery-6.jpg"
+                  loading="lazy"
+                  decoding="async"
+                  draggable="false"
+                  alt="Father seated in a white traditional top and fila cap, with mother standing behind him in a purple and teal gele and lace outfit" />
+              </button>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ---------- Photo lightbox ---------- -->
+    <div
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Enlarged photo">
+      <div class="lb-top">
+        <p class="eyebrow lb-count" id="lbCount">1 of 6</p>
+        <button
+          type="button"
+          class="lb-close"
+          id="lbClose"
+          aria-label="Close enlarged photo">
+          &times;
+        </button>
+      </div>
+      <div class="lb-stage" id="lbStage">
+        <img id="lbImg" src="assets/gallery-1.jpg" alt="" draggable="false" />
+      </div>
+      <div class="lb-bottom" id="lbBottom">
+        <button
+          type="button"
+          class="lb-nav"
+          id="lbPrev"
+          aria-label="Previous photo">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true">
+            <path d="m14 5-7 7 7 7" />
+          </svg>
+        </button>
+        <p class="font-script lb-caption">Sweet moments</p>
+        <button
+          type="button"
+          class="lb-nav"
+          id="lbNext"
+          aria-label="Next photo">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true">
+            <path d="m10 5 7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        var audio = document.getElementById('themeSong');
+        var cover = document.getElementById('cover');
+        var sealBtn = document.getElementById('sealBtn');
+        var musicBtn = document.getElementById('musicBtn');
+        var musicLabel = document.getElementById('musicLabel');
+        var iconPlay = document.getElementById('musicIconPlay');
+        var iconPause = document.getElementById('musicIconPause');
+        var stage = 'sealed';
+        var musicPlaying = false;
+
+        function setMusicUI(playing) {
+          musicPlaying = playing;
+          musicLabel.textContent = playing ? 'Pause music' : 'Play music';
+          iconPlay.style.display = playing ? 'none' : '';
+          iconPause.style.display = playing ? '' : 'none';
+          musicBtn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+          musicBtn.setAttribute(
+            'aria-label',
+            playing
+              ? 'Pause the theme song, Emi ma bimo'
+              : 'Play the theme song, Emi ma bimo',
+          );
+        }
+        function playMusic() {
+          var p = audio.play();
+          if (p && p.catch)
+            p.catch(function () {
+              setMusicUI(false);
+            });
+        }
+        audio.addEventListener('playing', function () {
+          setMusicUI(true);
+        });
+        audio.addEventListener('pause', function () {
+          setMusicUI(false);
+        });
+        audio.addEventListener(
+          'error',
+          function () {
+            setMusicUI(false);
+          },
+          true,
+        );
+
+        musicBtn.addEventListener('click', function () {
+          if (musicPlaying) {
+            audio.pause();
+          } else {
+            playMusic();
+          }
+        });
+
+        sealBtn.addEventListener('click', function () {
+          if (stage !== 'sealed') return;
+          stage = 'opening';
+          /* Start the chorus inside the seal tap gesture, which is what
+       mobile browsers require for sound to play. */
+          playMusic();
+          musicBtn.classList.add('shown');
+          cover.classList.add('opening');
+          var reduced = window.matchMedia(
+            '(prefers-reduced-motion: reduce)',
+          ).matches;
+          window.setTimeout(
+            function () {
+              stage = 'open';
+              cover.style.display = 'none';
+              document.body.classList.add('opened');
+              document.body.classList.remove('locked');
+              window.scrollTo({ top: 0 });
+              var heading = document.getElementById('heroHeading');
+              if (heading) {
+                try {
+                  heading.focus({ preventScroll: true });
+                } catch (e) {
+                  heading.focus();
+                }
+              }
+            },
+            reduced ? 60 : 1500,
+          );
+        });
+
+        /* ---------- Copy the Google Meet link ---------- */
+        var copyBtn = document.getElementById('copyMeetBtn');
+        var copyStatus = document.getElementById('copyMeetStatus');
+        if (copyBtn) {
+          copyBtn.addEventListener('click', function () {
+            var url = 'https://meet.google.com/ajq-wkku-drf';
+            function done(ok) {
+              copyStatus.textContent = ok
+                ? 'Meet link copied. You can paste it into your browser or calendar.'
+                : 'Copying did not work here. Please use the link above.';
+              window.setTimeout(function () {
+                copyStatus.textContent = '';
+              }, 5000);
+            }
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(url).then(
+                function () {
+                  done(true);
+                },
+                function () {
+                  done(false);
+                },
+              );
+            } else {
+              var ta = document.createElement('textarea');
+              ta.value = url;
+              ta.setAttribute('readonly', '');
+              ta.style.position = 'fixed';
+              ta.style.opacity = '0';
+              document.body.appendChild(ta);
+              ta.select();
+              var ok = false;
+              try {
+                ok = document.execCommand('copy');
+              } catch (e) {
+                ok = false;
+              }
+              document.body.removeChild(ta);
+              done(ok);
+            }
+          });
+        }
+
+        /* ---------- Gallery lightbox ---------- */
+        var photos = [];
+        var buttons = document.querySelectorAll(
+          '#galleryGrid button[data-index]',
+        );
+        buttons.forEach(function (btn) {
+          var img = btn.querySelector('img');
+          photos.push({
+            src: img.getAttribute('src'),
+            alt: img.getAttribute('alt'),
+          });
+        });
+        var lightbox = document.getElementById('lightbox');
+        var lbImg = document.getElementById('lbImg');
+        var lbCount = document.getElementById('lbCount');
+        var lbIndex = null;
+        var lbReturnFocus = null;
+
+        function showLightbox(i) {
+          var wasOpen = lbIndex !== null;
+          lbIndex = ((i % photos.length) + photos.length) % photos.length;
+          lbImg.src = photos[lbIndex].src;
+          lbImg.alt = photos[lbIndex].alt;
+          lbCount.textContent = lbIndex + 1 + ' of ' + photos.length;
+          lightbox.setAttribute(
+            'aria-label',
+            'Photo ' + (lbIndex + 1) + ' of ' + photos.length,
+          );
+          lightbox.classList.add('shown');
+          if (!wasOpen) {
+            lbReturnFocus = document.activeElement;
+            document.body.classList.add('locked');
+            document.getElementById('lbClose').focus();
+          }
+        }
+        function hideLightbox() {
+          lbIndex = null;
+          lightbox.classList.remove('shown');
+          if (stage === 'open') document.body.classList.remove('locked');
+          if (lbReturnFocus && lbReturnFocus.focus) lbReturnFocus.focus();
+          lbReturnFocus = null;
+        }
+        buttons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            showLightbox(parseInt(btn.getAttribute('data-index'), 10));
+          });
+        });
+        document
+          .getElementById('lbClose')
+          .addEventListener('click', hideLightbox);
+        document
+          .getElementById('lbPrev')
+          .addEventListener('click', function (e) {
+            e.stopPropagation();
+            showLightbox(lbIndex - 1);
+          });
+        document
+          .getElementById('lbNext')
+          .addEventListener('click', function (e) {
+            e.stopPropagation();
+            showLightbox(lbIndex + 1);
+          });
+        document
+          .getElementById('lbStage')
+          .addEventListener('click', function (e) {
+            e.stopPropagation();
+          });
+        document
+          .getElementById('lbBottom')
+          .addEventListener('click', function (e) {
+            e.stopPropagation();
+          });
+        lightbox.addEventListener('click', hideLightbox);
+        document.addEventListener('keydown', function (e) {
+          if (lbIndex === null) return;
+          if (e.key === 'Escape') hideLightbox();
+          if (e.key === 'ArrowRight') showLightbox(lbIndex + 1);
+          if (e.key === 'ArrowLeft') showLightbox(lbIndex - 1);
+          if (e.key === 'Tab') {
+            var focusables = [
+              document.getElementById('lbClose'),
+              document.getElementById('lbPrev'),
+              document.getElementById('lbNext'),
+            ];
+            var idx = focusables.indexOf(document.activeElement);
+            e.preventDefault();
+            if (e.shiftKey) {
+              focusables[(idx <= 0 ? focusables.length : idx) - 1].focus();
+            } else {
+              focusables[(idx + 1) % focusables.length].focus();
+            }
+          }
+        });
+        /* Swipe left or right on touch screens to move between photos. */
+        var touchStartX = null;
+        var touchStartY = null;
+        lightbox.addEventListener(
+          'touchstart',
+          function (e) {
+            touchStartX = e.changedTouches[0].clientX;
+            touchStartY = e.changedTouches[0].clientY;
+          },
+          { passive: true },
+        );
+        lightbox.addEventListener(
+          'touchend',
+          function (e) {
+            if (touchStartX === null || lbIndex === null) return;
+            var dx = e.changedTouches[0].clientX - touchStartX;
+            var dy = e.changedTouches[0].clientY - touchStartY;
+            touchStartX = null;
+            touchStartY = null;
+            if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+              showLightbox(lbIndex + (dx < 0 ? 1 : -1));
+            }
+          },
+          { passive: true },
+        );
+      })();
+    </script>
+  </body>
+</html>
